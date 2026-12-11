@@ -1,0 +1,205 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 265,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "gemini-3.5-flash-lite",
+    "route": "llm-small",
+    "kb_ids": [
+      "kb-002",
+      "kb-007",
+      "kb-019"
+    ]
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 279,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "gemini-3.5-flash-lite",
+    "route": "llm-small",
+    "kb_ids": [
+      "kb-027",
+      "kb-001",
+      "kb-014"
+    ]
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 292,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "gemini-3.5-flash-lite",
+    "route": "llm-big",
+    "kb_ids": [
+      "kb-006",
+      "kb-029",
+      "kb-003"
+    ]
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I'm sorry your order hasn't reached you yet. Please share your order number and I'll hand this over to our support team, who can check the status for you.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "model": null,
+    "route": "order-handover",
+    "kb_ids": [
+      "kb-004"
+    ]
+  },
+  {
+    "question": "I have a heart condition, can I drink Daily Brew every day?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 271,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "gemini-3.5-flash-lite",
+    "route": "llm-big",
+    "kb_ids": [
+      "kb-003",
+      "kb-006",
+      "kb-030"
+    ]
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I'm not sure about that one. I can help with Daily Brew questions (brewing, storage, caffeine, flavours, offers, orders). Would you like me to connect you with our support team?",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "model": null,
+    "route": "no-match",
+    "kb_ids": []
+  },
+  {
+    "question": "This is the WORST service!! My bottle arrived leaking and nobody replies. I want a refund NOW",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 264,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "gemini-3.5-flash-lite",
+    "route": "llm-big",
+    "kb_ids": [
+      "kb-015",
+      "kb-006",
+      "kb-009"
+    ]
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 272,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "gemini-3.5-flash-lite",
+    "route": "llm-small",
+    "kb_ids": [
+      "kb-007",
+      "kb-009",
+      "kb-001"
+    ]
+  },
+  {
+    "question": "ek bottle mein kitna caffeine hota hai?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 245,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "gemini-3.5-flash-lite",
+    "route": "llm-small",
+    "kb_ids": [
+      "kb-005",
+      "kb-013",
+      "kb-009"
+    ]
+  },
+  {
+    "question": "How much caffeine is in a bottle compared to instant coffee?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 250,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "gemini-3.5-flash-lite",
+    "route": "llm-small",
+    "kb_ids": [
+      "kb-005",
+      "kb-013",
+      "kb-009"
+    ]
+  },
+  {
+    "question": "Which flavours do you have and what do they cost?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 280,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "gemini-3.5-flash-lite",
+    "route": "llm-small",
+    "kb_ids": [
+      "kb-028",
+      "kb-017",
+      "kb-011"
+    ]
+  },
+  {
+    "question": "Is there any discount code right now?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 218,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "gemini-3.5-flash-lite",
+    "route": "llm-small",
+    "kb_ids": [
+      "kb-014",
+      "kb-004"
+    ]
+  },
+  {
+    "question": "Do you offer a monthly subscription plan?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 219,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "gemini-3.5-flash-lite",
+    "route": "llm-small",
+    "kb_ids": [
+      "kb-014",
+      "kb-004"
+    ]
+  },
+  {
+    "question": "How should I store coffee beans?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 302,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "gemini-3.5-flash-lite",
+    "route": "llm-small",
+    "kb_ids": [
+      "kb-001",
+      "kb-012",
+      "kb-031"
+    ]
+  },
+  {
+    "question": "I'm allergic to nuts, can I drink the hazelnut cold brew?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 339,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "gemini-3.5-flash-lite",
+    "route": "llm-big",
+    "kb_ids": [
+      "kb-003",
+      "kb-012",
+      "kb-006",
+      "kb-029"
+    ]
+  }
+]

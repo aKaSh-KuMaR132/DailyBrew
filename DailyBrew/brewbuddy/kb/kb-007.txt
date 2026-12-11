@@ -1,0 +1,3 @@
+id: kb-007
+topic: brewing
+text: Homemade cold brew tips: use a coarse grind, filtered water and a fine mesh or paper filter. Do not steep longer than 16 hours or it turns bitter. Keep it sealed in the fridge. [P] For best taste finish homemade cold brew within 5–7 days.

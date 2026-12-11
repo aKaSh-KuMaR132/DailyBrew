@@ -1,0 +1,3 @@
+id: kb-014
+topic: offers
+text: The current offer code and its dates are shown in the banner at the top of the website. [P] Offer codes must be applied at checkout and cannot be added to an order after it is placed.

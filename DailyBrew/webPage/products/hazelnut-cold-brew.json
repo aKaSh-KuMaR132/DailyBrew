@@ -1,0 +1,77 @@
+{
+  "id": "hazelnut-cold-brew",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "packSize": "200 ml × 6 pack",
+  "tagline": "Nutty, aromatic cold brew with real hazelnut notes",
+  "price": 590,
+  "mrp": 650,
+  "currency": "₹",
+  "discountPercent": 9,
+  "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&h=600&fit=crop",
+  "benefits": [
+    {
+      "title": "Real Hazelnut Flavour",
+      "description": "Infused with natural hazelnut extract — no artificial syrups or chemical aftertaste."
+    },
+    {
+      "title": "Same Smooth Base",
+      "description": "Built on our 16-hour Classic Cold Brew for low acidity and clean finish."
+    },
+    {
+      "title": "Dessert in a Bottle",
+      "description": "Tastes like a café hazelnut latte without the milk or sugar crash."
+    }
+  ],
+  "ingredients": "Filtered water, 100% Arabica coffee beans, natural hazelnut flavour",
+  "howToServe": [
+    "Shake well — the natural oils can settle.",
+    "Best over ice or with a splash of oat milk.",
+    "Try it as an affogato base: pour over a scoop of vanilla ice cream.",
+    "Keep refrigerated after opening and finish within 3 days."
+  ],
+  "faqs": [
+    {
+      "question": "Is the hazelnut flavour artificial?",
+      "answer": "No. We use natural hazelnut extract only. No synthetic flavourings or added sugar."
+    },
+    {
+      "question": "Does it contain nuts that could trigger allergies?",
+      "answer": "It contains natural hazelnut extract. If you have a severe nut allergy, please consult your doctor before trying."
+    },
+    {
+      "question": "How does it compare to the Classic?",
+      "answer": "Same smooth, low-acid base. The hazelnut version adds a warm, nutty aroma and a slightly sweeter perception without actual sugar."
+    },
+    {
+      "question": "Can I mix it with milk?",
+      "answer": "Yes — it pairs especially well with oat or almond milk for a barista-style iced latte at home."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Sneha R.",
+      "rating": 5,
+      "date": "2025-11-20",
+      "title": "Tastes like a fancy café drink",
+      "text": "I was sceptical about flavoured cold brew, but this is excellent. Real nutty smell, zero artificial aftertaste."
+    },
+    {
+      "author": "Vikram T.",
+      "rating": 4,
+      "date": "2025-11-03",
+      "title": "Great alternative to syrups",
+      "text": "Finally a ready-to-drink option that doesn’t taste like candy. Slightly pricier than Classic but worth it for the flavour."
+    },
+    {
+      "author": "Meera P.",
+      "rating": 5,
+      "date": "2025-10-18",
+      "title": "Office favourite",
+      "text": "The whole team fights over the last bottle. Ordering the 12-pack next time."
+    }
+  ],
+  "ratingSummary": {
+    "average": 4.6,
+    "count": 89
+  }
+}

@@ -1,0 +1,3 @@
+id: kb-011
+topic: products
+text: Classic cold brew contains only filtered water and 100% Arabica coffee beans: no sugar, no preservatives, no flavouring. Flavoured versions add natural hazelnut, caramel or cocoa flavour. None has added sugar.

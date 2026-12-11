@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "text": "Buy 2 Get 1 Free on all Cold Brew packs",
+  "code": "BUY2GET1",
+  "startDate": "2025-11-01T00:00:00+05:30",
+  "endDate": "2027-01-31T23:59:59+05:30",
+  "backgroundColor": "#2c1810",
+  "textColor": "#f5e6d3",
+  "ctaText": "Shop the offer",
+  "ctaLink": "#products"
+}

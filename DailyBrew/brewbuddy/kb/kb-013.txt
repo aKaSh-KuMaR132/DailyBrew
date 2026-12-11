@@ -1,0 +1,3 @@
+id: kb-013
+topic: caffeine
+text: Caffeine figures are approximate and can vary slightly between batches. Daily Brew does not advise on how much caffeine is right for a person; refer such questions to their doctor.

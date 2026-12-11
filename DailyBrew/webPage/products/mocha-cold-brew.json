@@ -1,0 +1,77 @@
+{
+  "id": "mocha-cold-brew",
+  "name": "Daily Brew Mocha Cold Brew",
+  "packSize": "200 ml × 6 pack",
+  "tagline": "Deep cocoa meets smooth cold brew, ready to pour",
+  "price": 620,
+  "mrp": 690,
+  "currency": "₹",
+  "discountPercent": 10,
+  "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600&h=600&fit=crop",
+  "benefits": [
+    {
+      "title": "Rich Cocoa Depth",
+      "description": "Dark, bittersweet cocoa notes layered over smooth Arabica for a proper mocha character."
+    },
+    {
+      "title": "Smooth Cold Brew Base",
+      "description": "Slow-steeped for 16 hours, so it stays low in acidity and easy to drink."
+    },
+    {
+      "title": "Mocha, Ready to Pour",
+      "description": "No blending, no syrups. Chill, shake and pour for a café-style mocha in seconds."
+    }
+  ],
+  "ingredients": "Filtered water, 100% Arabica coffee beans, natural cocoa extract",
+  "howToServe": [
+    "Shake well, as the cocoa can settle at the bottom.",
+    "Serve over ice for a bold, chocolatey iced mocha.",
+    "Top with a splash of milk or a spoon of whipped cream.",
+    "Refrigerate after opening and finish within 3 days."
+  ],
+  "faqs": [
+    {
+      "question": "Does it taste like hot chocolate?",
+      "answer": "No. It is a coffee-first drink with a bittersweet cocoa finish, closer to a café mocha than a hot chocolate."
+    },
+    {
+      "question": "How does it compare to the Classic?",
+      "answer": "Same smooth, low-acid base. The mocha version adds a deeper, chocolatey body."
+    },
+    {
+      "question": "Can I mix it with milk?",
+      "answer": "Yes. A splash of milk gives a creamy iced mocha. Oat milk works especially well."
+    },
+    {
+      "question": "How long does it stay fresh?",
+      "answer": "Please check the best-before date on the bottle. Once opened, refrigerate and finish within 3 days."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Arjun P.",
+      "rating": 5,
+      "date": "2025-11-18",
+      "title": "Chocolate lover's cold brew",
+      "text": "Properly chocolatey without tasting like candy. The coffee still comes through."
+    },
+    {
+      "author": "Divya S.",
+      "rating": 5,
+      "date": "2025-11-05",
+      "title": "Dessert replacement",
+      "text": "I pour it over ice after dinner instead of reaching for sweets. Really satisfying."
+    },
+    {
+      "author": "Rohan G.",
+      "rating": 4,
+      "date": "2025-10-25",
+      "title": "Bold and smooth",
+      "text": "Rich and smooth. Shake it well before opening. A little pricey, but worth it."
+    }
+  ],
+  "ratingSummary": {
+    "average": 4.7,
+    "count": 76
+  }
+}

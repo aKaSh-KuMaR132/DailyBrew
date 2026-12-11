@@ -1,0 +1,3 @@
+id: kb-008
+topic: brewing
+text: Serving ideas: iced latte with regular, oat or almond milk; affogato over vanilla ice cream; protein shakes; desserts; coffee cocktails.

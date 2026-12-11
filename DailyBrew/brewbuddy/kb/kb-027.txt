@@ -1,0 +1,3 @@
+id: kb-027
+topic: storage
+text: Exposure to direct sunlight and heat can degrade the flavor of coffee. Always store your Daily Brew in a cool, dark place (like a pantry) before opening, and in the refrigerator at 2–6°C after opening.

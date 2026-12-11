@@ -1,0 +1,4 @@
+id: kb-024
+title: Adding milk or plant milk
+keywords: milk, oat, almond, soy, plant, mix, add milk
+text: You can add milk to Daily Brew. ⟨FILL: list only the milks you are sure about; remove "oat" and "almond" if not confirmed⟩

@@ -1,0 +1,3 @@
+id: kb-006
+topic: brewing
+text: Daily Brew bottles are ready to drink. Shake gently, serve chilled or over ice. Optional: add a splash of milk or a dash of cinnamon.

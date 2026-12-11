@@ -1,0 +1,4 @@
+id: kb-023
+title: Dairy and allergens in flavours
+keywords: dairy, milk, lactose, vegan, allergen, allergy, contains, mocha, caramel
+text: Mocha: ⟨FILL: contains dairy? yes/no⟩. Caramel: ⟨FILL⟩. Classic: ⟨FILL⟩. Hazelnut contains natural hazelnut extract. Always check the bottle label for allergens and consult your doctor if you have an allergy.

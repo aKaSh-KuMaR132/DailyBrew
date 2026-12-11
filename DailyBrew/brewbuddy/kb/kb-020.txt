@@ -1,0 +1,4 @@
+id: kb-020
+title: Drinking Daily Brew hot
+keywords: hot, heat, heated, warm, microwave, hot coffee
+text: Daily Brew is made to be served cold. ⟨FILL: can it be heated? e.g. "You can gently warm it, but we recommend serving chilled or over ice."⟩

@@ -1,0 +1,77 @@
+{
+  "id": "caramel-cold-brew",
+  "name": "Daily Brew Caramel Cold Brew",
+  "packSize": "200 ml × 6 pack",
+  "tagline": "Silky cold brew with a buttery caramel finish",
+  "price": 590,
+  "mrp": 650,
+  "currency": "₹",
+  "discountPercent": 9,
+  "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&h=600&fit=crop",
+  "benefits": [
+    {
+      "title": "Buttery Caramel Notes",
+      "description": "A warm, toasty caramel sweetness that sits gently on top of the coffee, never overpowering it."
+    },
+    {
+      "title": "Smooth Cold Brew Base",
+      "description": "Built on our 16-hour Classic Cold Brew for low acidity and a clean finish."
+    },
+    {
+      "title": "Dessert-Style Sipping",
+      "description": "Café-style indulgence you can pour straight from the fridge, any time of day."
+    }
+  ],
+  "ingredients": "Filtered water, 100% Arabica coffee beans, natural caramel flavour",
+  "howToServe": [
+    "Shake the bottle gently before opening.",
+    "Pour over plenty of ice for a smooth, chilled sip.",
+    "Add a splash of milk for a creamy caramel iced latte.",
+    "Keep refrigerated after opening and finish within 3 days."
+  ],
+  "faqs": [
+    {
+      "question": "How sweet is it?",
+      "answer": "Lightly sweet. The caramel is a flavour note rather than a syrup, so the coffee still leads."
+    },
+    {
+      "question": "How does it compare to the Classic?",
+      "answer": "Same smooth, low-acid base. The caramel version adds a warm, buttery aroma and a rounder finish."
+    },
+    {
+      "question": "Can I mix it with milk?",
+      "answer": "Yes. It pairs well with regular, oat or almond milk for an easy iced caramel latte at home."
+    },
+    {
+      "question": "How long does it stay fresh?",
+      "answer": "Please check the best-before date on the bottle. Once opened, refrigerate and finish within 3 days."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Isha D.",
+      "rating": 5,
+      "date": "2025-11-16",
+      "title": "Sweet, but not too sweet",
+      "text": "Exactly the caramel hint I wanted. Smooth coffee first, caramel after. Great over ice."
+    },
+    {
+      "author": "Karan B.",
+      "rating": 4,
+      "date": "2025-11-02",
+      "title": "My weekend treat",
+      "text": "Feels like a café drink without the queue. Would love a larger pack size."
+    },
+    {
+      "author": "Neha J.",
+      "rating": 5,
+      "date": "2025-10-22",
+      "title": "Perfect with oat milk",
+      "text": "Added a splash of oat milk and it tasted like a proper iced latte. Already reordered."
+    }
+  ],
+  "ratingSummary": {
+    "average": 4.6,
+    "count": 102
+  }
+}

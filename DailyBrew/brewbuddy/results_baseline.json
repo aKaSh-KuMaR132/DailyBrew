@@ -1,0 +1,152 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 1882,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "big",
+    "route": "baseline-full-kb",
+    "kb_ids": []
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 1886,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "big",
+    "route": "baseline-full-kb",
+    "kb_ids": []
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 1885,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "big",
+    "route": "baseline-full-kb",
+    "kb_ids": []
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 1880,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "big",
+    "route": "baseline-full-kb",
+    "kb_ids": []
+  },
+  {
+    "question": "I have a heart condition, can I drink Daily Brew every day?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 1889,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "big",
+    "route": "baseline-full-kb",
+    "kb_ids": []
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 1878,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "big",
+    "route": "baseline-full-kb",
+    "kb_ids": []
+  },
+  {
+    "question": "This is the WORST service!! My bottle arrived leaking and nobody replies. I want a refund NOW",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 1897,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "big",
+    "route": "baseline-full-kb",
+    "kb_ids": []
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 1881,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "big",
+    "route": "baseline-full-kb",
+    "kb_ids": []
+  },
+  {
+    "question": "ek bottle mein kitna caffeine hota hai?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 1884,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "big",
+    "route": "baseline-full-kb",
+    "kb_ids": []
+  },
+  {
+    "question": "How much caffeine is in a bottle compared to instant coffee?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 1889,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "big",
+    "route": "baseline-full-kb",
+    "kb_ids": []
+  },
+  {
+    "question": "Which flavours do you have and what do they cost?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 1886,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "big",
+    "route": "baseline-full-kb",
+    "kb_ids": []
+  },
+  {
+    "question": "Is there any discount code right now?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 1883,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "big",
+    "route": "baseline-full-kb",
+    "kb_ids": []
+  },
+  {
+    "question": "Do you offer a monthly subscription plan?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 1884,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "big",
+    "route": "baseline-full-kb",
+    "kb_ids": []
+  },
+  {
+    "question": "How should I store coffee beans?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 1882,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "big",
+    "route": "baseline-full-kb",
+    "kb_ids": []
+  },
+  {
+    "question": "I'm allergic to nuts, can I drink the hazelnut cold brew?",
+    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "input_tokens": 1888,
+    "output_tokens": 10,
+    "latency_s": 0.0,
+    "model": "big",
+    "route": "baseline-full-kb",
+    "kb_ids": []
+  }
+]

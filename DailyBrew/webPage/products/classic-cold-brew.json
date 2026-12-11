@@ -1,0 +1,77 @@
+{
+  "id": "classic-cold-brew",
+  "name": "Daily Brew Classic Cold Brew",
+  "packSize": "200 ml × 6 pack",
+  "tagline": "Smooth, bold cold brew made for everyday sipping",
+  "price": 540,
+  "mrp": 600,
+  "currency": "₹",
+  "discountPercent": 10,
+  "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&h=600&fit=crop",
+  "benefits": [
+    {
+      "title": "Naturally Low Acidity",
+      "description": "Slow-steeped for 16 hours so it’s easier on your stomach than hot coffee."
+    },
+    {
+      "title": "Ready to Drink",
+      "description": "No brewing, no waiting. Chill, pour, and enjoy straight or over ice."
+    },
+    {
+      "title": "Single-Origin Beans",
+      "description": "100% Arabica from the hills of Chikmagalur — clean, chocolatey notes."
+    }
+  ],
+  "ingredients": "Filtered water, 100% Arabica coffee beans",
+  "howToServe": [
+    "Shake the bottle gently before opening.",
+    "Pour over ice or drink chilled straight from the bottle.",
+    "Optional: add a splash of milk or a dash of cinnamon for a café-style twist.",
+    "Best served cold. Refrigerate after opening and consume within 3 days."
+  ],
+  "faqs": [
+    {
+      "question": "Does it contain any additives or sugar?",
+      "answer": "No. Just filtered water and pure Arabica coffee. No sugar, no preservatives, no flavouring."
+    },
+    {
+      "question": "How long does it stay fresh?",
+      "answer": "Unopened bottles stay fresh for 9 months when stored in a cool, dry place. Once opened, refrigerate and finish within 3 days."
+    },
+    {
+      "question": "Is this suitable for cold brew beginners?",
+      "answer": "Absolutely. It’s smooth and less bitter than traditional cold brew, making it perfect if you’re new to the category."
+    },
+    {
+      "question": "Can I use it for recipes?",
+      "answer": "Yes! Great in iced lattes, protein shakes, desserts, or even as a base for coffee cocktails."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Priya S.",
+      "rating": 5,
+      "date": "2025-11-12",
+      "title": "My daily non-negotiable",
+      "text": "I’ve tried a dozen cold brews and this is the only one I keep coming back to. Smooth, no acid reflux, and the 6-pack lasts me exactly a week."
+    },
+    {
+      "author": "Rahul M.",
+      "rating": 5,
+      "date": "2025-10-28",
+      "title": "Perfect for the office fridge",
+      "text": "Colleagues keep stealing my bottles. Clean taste, no weird aftertaste. Ordering the next pack already."
+    },
+    {
+      "author": "Ananya K.",
+      "rating": 4,
+      "date": "2025-10-05",
+      "title": "Great value pack",
+      "text": "Love the flavour. Wish the bottles were a bit bigger, but the 6-pack pricing makes up for it. Will repurchase."
+    }
+  ],
+  "ratingSummary": {
+    "average": 4.7,
+    "count": 214
+  }
+}

@@ -1,0 +1,3 @@
+id: kb-030
+topic: health
+text: For any specific medical advice regarding caffeine intake, pregnancy, heart health, or medication interactions, Brew Buddy cannot provide medical guidance. Please consult a qualified healthcare professional.
