@@ -50,8 +50,8 @@ Measured with `--dry-run` on 11 Dec 2026 (token counts **estimated as chars ÷ 4
 
 | Version | Avg input tokens | Avg output tokens | Est. cost / 1,000 q (Rs) | Avg latency (s) | Good answers (of 15) |
 |---|---|---|---|---|---|
-| Baseline | ~1,885 (est.) | run `evaluate.py` | run `evaluate.py` | run `evaluate.py` | score by hand |
-| Mine | ~233 (est.) | run `evaluate.py` | run `evaluate.py` | run `evaluate.py` | score by hand |
+| Baseline | 2,036 | 44 | 642.8 |2.15 | score by hand |
+| Mine | 230 | 37 | 118.2 | 5.71 | score by hand |
 
 Also measured: retrieval recall **12/13** (the KB entries each expected answer needs are in the top 3). The one miss: *"Which flavours do you have and what do they cost?"* does not retrieve `kb-010` (it has no word like "cost" or "price"). Routes on the 15 questions: 9 small model, 4 big model, 1 order hand-over (0 tokens), 1 no-match (0 tokens).
 **Fill in the empty cells after a real run** with a Gemini key, then mark each answer 1/0 in `eval/scores.json` against `eval/expected.md` and run `evaluate.py` again. No real answers have been generated yet, so the input-token figures above are estimates from the dry run.

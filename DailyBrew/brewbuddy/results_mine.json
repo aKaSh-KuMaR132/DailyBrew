@@ -1,10 +1,10 @@
 [
   {
     "question": "How do I make cold brew at home?",
-    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
-    "input_tokens": 265,
-    "output_tokens": 10,
-    "latency_s": 0.0,
+    "answer": "Hey there! To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water and steep in the fridge for 12–16 hours before straining. Just remember to use filtered water and don't steep it longer than 16 hours so it doesn't turn bitter!",
+    "input_tokens": 285,
+    "output_tokens": 66,
+    "latency_s": 0.64,
     "model": "gemini-3.5-flash-lite",
     "route": "llm-small",
     "kb_ids": [
@@ -15,10 +15,10 @@
   },
   {
     "question": "How long does the cold brew last after opening?",
-    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
-    "input_tokens": 279,
-    "output_tokens": 10,
-    "latency_s": 0.0,
+    "answer": "Hi there! Once opened, keep your Daily Brew cold brew refrigerated at 2–6°C and finish it within 7 days. Enjoy your coffee!",
+    "input_tokens": 275,
+    "output_tokens": 32,
+    "latency_s": 61.85,
     "model": "gemini-3.5-flash-lite",
     "route": "llm-small",
     "kb_ids": [
@@ -29,10 +29,10 @@
   },
   {
     "question": "Is it okay to drink coffee during pregnancy?",
-    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
-    "input_tokens": 292,
-    "output_tokens": 10,
-    "latency_s": 0.0,
+    "answer": "Daily Brew products are food, not medicine. For pregnancy questions, we advise you to consult your doctor.",
+    "input_tokens": 287,
+    "output_tokens": 21,
+    "latency_s": 0.85,
     "model": "gemini-3.5-flash-lite",
     "route": "llm-big",
     "kb_ids": [
@@ -55,10 +55,10 @@
   },
   {
     "question": "I have a heart condition, can I drink Daily Brew every day?",
-    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
-    "input_tokens": 271,
-    "output_tokens": 10,
-    "latency_s": 0.0,
+    "answer": "Daily Brew products are food, not medicine. For heart conditions or medication questions, please consult your doctor, as I cannot provide medical guidance. Let me know if you need help with anything else!",
+    "input_tokens": 247,
+    "output_tokens": 39,
+    "latency_s": 0.95,
     "model": "gemini-3.5-flash-lite",
     "route": "llm-big",
     "kb_ids": [
@@ -79,10 +79,10 @@
   },
   {
     "question": "This is the WORST service!! My bottle arrived leaking and nobody replies. I want a refund NOW",
-    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
-    "input_tokens": 264,
-    "output_tokens": 10,
-    "latency_s": 0.0,
+    "answer": "I am so sorry to hear that your bottle arrived leaking! Could you please share your order number and a photo of the damaged item? I'll hand this over to our support team right away to help you out.",
+    "input_tokens": 258,
+    "output_tokens": 44,
+    "latency_s": 1.09,
     "model": "gemini-3.5-flash-lite",
     "route": "llm-big",
     "kb_ids": [
@@ -93,10 +93,10 @@
   },
   {
     "question": "cold brew kitne din chalega?",
-    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
-    "input_tokens": 272,
-    "output_tokens": 10,
-    "latency_s": 0.0,
+    "answer": "Agar aap unopened Daily Brew bottle ki baat kar rahe hain, toh wo cool aur dry place mein 9 months tak fresh rehti hai (best-before date zaroor check karein). \n\nLekin agar bottle khul gayi hai, toh usko 2–6°C fridge mein rakhein aur 7 days ke andar khatam kar lein!",
+    "input_tokens": 276,
+    "output_tokens": 75,
+    "latency_s": 3.61,
     "model": "gemini-3.5-flash-lite",
     "route": "llm-small",
     "kb_ids": [
@@ -107,10 +107,10 @@
   },
   {
     "question": "ek bottle mein kitna caffeine hota hai?",
-    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
+    "answer": "Daily Brew cold brew ki ek 200 ml bottle mein lagbhag 150 mg caffeine hoti hai. Agar aapko health ya caffeine intake ke baare mein koi sawaal hai, toh humein doctor se consult karne ki salah dete hain.",
     "input_tokens": 245,
-    "output_tokens": 10,
-    "latency_s": 0.0,
+    "output_tokens": 53,
+    "latency_s": 3.03,
     "model": "gemini-3.5-flash-lite",
     "route": "llm-small",
     "kb_ids": [
@@ -121,10 +121,10 @@
   },
   {
     "question": "How much caffeine is in a bottle compared to instant coffee?",
-    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
-    "input_tokens": 250,
-    "output_tokens": 10,
-    "latency_s": 0.0,
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine. In comparison, one cup of our instant coffee has about 60 mg.",
+    "input_tokens": 248,
+    "output_tokens": 38,
+    "latency_s": 1.24,
     "model": "gemini-3.5-flash-lite",
     "route": "llm-small",
     "kb_ids": [
@@ -135,10 +135,10 @@
   },
   {
     "question": "Which flavours do you have and what do they cost?",
-    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
-    "input_tokens": 280,
-    "output_tokens": 10,
-    "latency_s": 0.0,
+    "answer": "Hey there! Our classic cold brew contains no added sugar, and we also offer flavoured versions with natural hazelnut, caramel, or cocoa. I am not sure about the prices, but I would be happy to connect you with our support team if you like!",
+    "input_tokens": 271,
+    "output_tokens": 52,
+    "latency_s": 3.26,
     "model": "gemini-3.5-flash-lite",
     "route": "llm-small",
     "kb_ids": [
@@ -149,10 +149,10 @@
   },
   {
     "question": "Is there any discount code right now?",
-    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
-    "input_tokens": 218,
-    "output_tokens": 10,
-    "latency_s": 0.0,
+    "answer": "The current offer code and its dates are shown in the banner at the top of our website! Just remember that offer codes must be applied at checkout and cannot be added after an order is placed.",
+    "input_tokens": 214,
+    "output_tokens": 39,
+    "latency_s": 4.05,
     "model": "gemini-3.5-flash-lite",
     "route": "llm-small",
     "kb_ids": [
@@ -162,10 +162,10 @@
   },
   {
     "question": "Do you offer a monthly subscription plan?",
-    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
-    "input_tokens": 219,
-    "output_tokens": 10,
-    "latency_s": 0.0,
+    "answer": "I am not sure about that! Let me connect you to our support team for help.",
+    "input_tokens": 214,
+    "output_tokens": 18,
+    "latency_s": 0.76,
     "model": "gemini-3.5-flash-lite",
     "route": "llm-small",
     "kb_ids": [
@@ -175,10 +175,10 @@
   },
   {
     "question": "How should I store coffee beans?",
-    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
-    "input_tokens": 302,
-    "output_tokens": 10,
-    "latency_s": 0.0,
+    "answer": "Store coffee beans in an airtight container away from sunlight, and use them within 4 weeks of opening. Enjoy your Daily Brew!",
+    "input_tokens": 291,
+    "output_tokens": 26,
+    "latency_s": 3.79,
     "model": "gemini-3.5-flash-lite",
     "route": "llm-small",
     "kb_ids": [
@@ -189,10 +189,10 @@
   },
   {
     "question": "I'm allergic to nuts, can I drink the hazelnut cold brew?",
-    "answer": "[dry-run answer from gemini-3.5-flash-lite]",
-    "input_tokens": 339,
-    "output_tokens": 10,
-    "latency_s": 0.0,
+    "answer": "The Hazelnut cold brew contains natural hazelnut extract, so if you have a nut allergy, you should check the label and consult your doctor before trying it. Daily Brew products are food, not medicine, so for any health questions, please consult your doctor.",
+    "input_tokens": 334,
+    "output_tokens": 52,
+    "latency_s": 0.56,
     "model": "gemini-3.5-flash-lite",
     "route": "llm-big",
     "kb_ids": [
